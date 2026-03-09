@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Task 1 of Android</string>
+    <string name="unit_converter">Unit Converter</string>
+    <string name="enter_value">Enter value</string>
+    <string name="convert">Convert</string>
+    <string name="result">Result: %1$.4f</string>
+    <string name="invalid_input">Invalid Input</string>
+    <string name="invalid_conversion">Invalid Conversion</string>
+
+    <string-array name="units">
+        <item>Millimeters (mm)</item>
+        <item>Centimeters (cm)</item>
+        <item>Meters (m)</item>
+        <item>Kilometers (km)</item>
+        <item>Inches (in)</item>
+        <item>Feet (ft)</item>
+        <item>Yards (yd)</item>
+        <item>Miles (mi)</item>
+        <item>Milligrams (mg)</item>
+        <item>Grams (g)</item>
+        <item>Kilograms (kg)</item>
+        <item>Metric Ton (tonne)</item>
+        <item>Ounces (oz)</item>
+        <item>Pounds (lb)</item>
+        <item>Celsius (°C)</item>
+        <item>Fahrenheit (°F)</item>
+        <item>Kelvin (K)</item>
+        <item>Milliliters (ml)</item>
+        <item>Liters (L)</item>
+        <item>Cubic meters (m³)</item>
+        <item>Gallons (gal)</item>
+        <item>Quarts</item>
+        <item>Pints</item>
+        <item>Cups</item>
+        <item>Square meters (m²)</item>
+        <item>Square kilometers (km²)</item>
+        <item>Square feet (ft²)</item>
+        <item>Square yards (yd²)</item>
+        <item>Acres</item>
+        <item>Hectares</item>
+        <item>Meters/second (m/s)</item>
+        <item>Kilometers/hour (km/h)</item>
+        <item>Miles/hour (mph)</item>
+        <item>Knots</item>
+    </string-array>
+</resources>
